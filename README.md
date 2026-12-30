@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Shivam Upadhyay
 
-<!--
-**demon-shiv/demon-shiv** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full stack developer in Noida, Delhi NCR. I build web apps with React, Next.js, Node.js, PHP and MySQL/MongoDB.
 
-Here are some ideas to get you started:
+## Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [SplitKaro](https://bill-splitter-eight-self.vercel.app/): split bills with your group and settle up with UPI
+- [NuviFile](https://nuvifile.vercel.app/): free image and PDF tools, no sign-up
+- [Portfolio](https://my-portfolio-woad-five-50.vercel.app/): HRMS, CRM and 30+ WordPress/WooCommerce sites
+
+## Stack
+
+React · Next.js · Node.js · Express · PHP · Laravel · CodeIgniter · MySQL · MongoDB · WordPress
